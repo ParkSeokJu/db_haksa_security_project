@@ -1,4 +1,4 @@
-# db_haksa_web_project
+# db_haksa_security_project
 데이터베이스 구축 팀프로젝트 학사관리 웹 만들기
 
 # 로컬 main 최신화 순서
